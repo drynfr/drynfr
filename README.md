@@ -8,12 +8,12 @@ Informatics student focused on **Workflow Automation**, **Cloudflare Edge**, and
 - 💬 Ask me about **workflow automation**, **self-hosting**, or **Cloudflare Workers**
 - 🌐 Portfolio: **[drynfr.my.id](https://drynfr.my.id)**
 
-## 🌐 Socials
+## Socials
 [![Website](https://img.shields.io/badge/Website-drynfr.my.id-1D1E42?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://drynfr.my.id)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/_ddaryar/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dary3281@gmail.com)
 
-## 💻 Stack & Tools
+## Stack & Tools
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
