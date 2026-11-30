@@ -1,14 +1,24 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+# Hi, I'm Dary (`@drynfr`)
 
+Informatics student focused on **Workflow Automation**, **Cloudflare Edge**, and **IT Infrastructure**.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/_ddaryar/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dary3281@gmail.com) 
+- 🔭 Currently building **[ShortFlare](https://github.com/drynfr/shortflare)** — a zero-write URL shortener on Cloudflare Workers & KV
+- 🌱 Exploring **n8n automation**, **Docker**, and **Zero Trust / serverless security**
+- 💬 Ask me about **workflow automation**, **self-hosting**, or **Cloudflare Workers**
+- 🌐 Portfolio: **[drynfr.my.id](https://drynfr.my.id)**
 
-## 💻 Exploring 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 🌐 Socials
+[![Website](https://img.shields.io/badge/Website-drynfr.my.id-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://drynfr.my.id)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/_ddaryar/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dary3281@gmail.com)
+
+## 💻 Stack & Tools
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -16,6 +26,4 @@
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AhmRikoDys&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![Visitor Count](https://visitcount.itsvg.in/api?id=drynfr&icon=0&color=0)](https://visitcount.itsvg.in)
