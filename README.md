@@ -25,6 +25,3 @@ Informatics student focused on **Workflow Automation**, **Cloudflare Edge**, and
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=drynfr&color=F38020&style=for-the-badge&label=PROFILE+VIEWS)
