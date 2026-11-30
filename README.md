@@ -3,12 +3,13 @@
 Informatics student focused on **Workflow Automation**, **Cloudflare Edge**, and **IT Infrastructure**.
 
 - 🔭 Currently building **[ShortFlare](https://github.com/drynfr/shortflare)** — a zero-write URL shortener on Cloudflare Workers & KV
-- 🌱 Exploring **n8n automation**, **Docker**, and **Zero Trust / serverless security**
+- 🤝 Looking for help with **open-source feedback and edge security reviews**
+- 🌱 Currently learning **Cloudflare Workers**, **Zero Trust**, and **n8n automation**
 - 💬 Ask me about **workflow automation**, **self-hosting**, or **Cloudflare Workers**
 - 🌐 Portfolio: **[drynfr.my.id](https://drynfr.my.id)**
 
 ## 🌐 Socials
-[![Website](https://img.shields.io/badge/Website-drynfr.my.id-0D1117?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://drynfr.my.id)
+[![Website](https://img.shields.io/badge/Website-drynfr.my.id-1D1E42?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://drynfr.my.id)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/_ddaryar/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dary3281@gmail.com)
 
@@ -26,4 +27,4 @@ Informatics student focused on **Workflow Automation**, **Cloudflare Edge**, and
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
 
 ---
-[![Visitor Count](https://visitcount.itsvg.in/api?id=drynfr&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=drynfr&color=F38020&style=for-the-badge&label=PROFILE+VIEWS)
